@@ -1,1 +1,1 @@
-<img src="Bannerr.png" alt="Banner">
+<img src="GH Banner.png" alt="Banner">
